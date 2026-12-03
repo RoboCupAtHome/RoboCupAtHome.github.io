@@ -1,0 +1,46 @@
+year: 2023
+committees:
+  - name: "Executive Committee"
+    email: rc-home-ec@lists.robocup.org
+    members:
+      - name: "Alexander Moriarty"
+        affiliation: "Intrinsic an Alphabet Company, USA"
+      - name: "Hiroyuki Okada"
+        affiliation: "Tamagawa University, Japan"
+      - name: "Justin Hart"
+        affiliation: "University of Texas at Austin, USA"
+      - name: "Mauricio Matamoros"
+        affiliation: "University of Koblenz, Germany"
+  - name: "Technical Committee"
+    email: rc-home-tc@lists.robocup.org
+    members:
+      - name: "Alex Mitrevski"
+        affiliation: "Germany"
+      - name: "Fagner Pimentel"
+        affiliation: "Brazil"
+      - name: "Katarzyna Pasternak"
+        affiliation: "USA"
+      - name: "Matteo Leonetti"
+        affiliation: "King's College London, UK"
+      - name: "Johannes Kummert"
+        affiliation: "Bielefeld University, Germany"
+  - name: "Organizing Committee"
+    email: rc-home-oc@lists.robocup.org
+    members:
+      - name: "Maxime St-Pierre"
+        role: "Chair"
+        affiliation: "Canada"
+      - name: "Kanjanapan Sukvichai"
+        role: "Local Chair"
+        affiliation: "Kasetsart University, Thailand"
+      - name: "Pruittikorn Smithmaitrie"
+        role: "Local Co-Chair"
+        affiliation: "Prince of Songkla University, Thailand"
+      - name: "Nathalie Connolly"
+        affiliation: "Canada"
+      - name: "Fabrice Jumel"
+        affiliation: "France"
+      - name: "Oscar Fuentes-Casarrubias"
+        affiliation: "UNAM, Mexico"
+      - name: "Rodrigo Salas"
+        affiliation: "Chile"

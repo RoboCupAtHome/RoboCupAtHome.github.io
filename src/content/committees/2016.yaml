@@ -1,0 +1,46 @@
+year: 2016
+committees:
+  - name: "Executive Committee"
+    email: rc-home-ec@lists.robocup.org
+    members:
+      - name: "Dirk Holz"
+        affiliation: "University of Bonn, Germany"
+      - name: "Maja Rudinac"
+        affiliation: "Delft University of Technology, Netherlands"
+      - name: "Sven Wachsmuth"
+        affiliation: "Bielefeld University, Germany"
+  - name: "Technical Committee"
+    email: rc-home-tc@lists.robocup.org
+    members:
+      - name: "Kai Chen"
+        affiliation: "USTC, China"
+      - name: "Caleb Rascon"
+        affiliation: "UNAM, Mexico"
+      - name: "Loy Van Beek"
+        affiliation: "Eindhoven University of Technology, Netherlands"
+      - name: "Mauricio Matamoros"
+        affiliation: "Delft University of Technology, Netherlands"
+      - name: "Josemar Rodrigues de Souza"
+        affiliation: "Bahia State University, Brazil"
+      - name: "Hideoki Nagano"
+        affiliation: "Tokyo City University, Japan"
+      - name: "Loreto Martinez Luz Sanchez"
+        affiliation: "University of Chile, Chile"
+  - name: "Organizing Committee"
+    email: rc-home-oc@lists.robocup.org
+    members:
+      - name: "Sebastian Meyer zu Borgsen"
+        role: "Chair"
+        affiliation: "Bielefeld University, Germany"
+      - name: "Paul G. Ploeger"
+        role: "Local Chair"
+        affiliation: "Bonn-Rhein-Sieg University, Germany"
+      - name: "Dirk Holz"
+        role: "Local Chair"
+        affiliation: "University of Bonn, Germany"
+      - name: "Krit Chaiso"
+        affiliation: "Kasetsart University, Thailand"
+      - name: "Fagner Pimentel"
+        affiliation: "Bahia State University, Brazil"
+      - name: "Raphael Memmesheimer"
+        affiliation: "University of Koblenz, Germany"

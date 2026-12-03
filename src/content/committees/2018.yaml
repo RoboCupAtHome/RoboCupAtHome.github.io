@@ -1,0 +1,37 @@
+year: 2018
+committees:
+  - name: "Executive Committee"
+    email: rc-home-ec@lists.robocup.org
+    members:
+      - name: "Kai Chen"
+        affiliation: "USTC, China"
+      - name: "Dirk Holz"
+        affiliation: "University of Bonn, Germany"
+      - name: "Caleb Rascon"
+        affiliation: "UNAM, Mexico"
+      - name: "Sven Wachsmuth"
+        affiliation: "Bielefeld University, Germany"
+  - name: "Technical Committee"
+    email: rc-home-tc@lists.robocup.org
+    members:
+      - name: "Loy Van Beek"
+        affiliation: "Eindhoven University of Technology, Netherlands"
+      - name: "Kathrin Evers"
+        affiliation: "TU Dresden, Germany"
+      - name: "Hideaki Nagano"
+        affiliation: "Tokyo City University, Japan"
+      - name: "Rodrigo Ventura"
+        affiliation: "Instituto Superior Técnico, Portugal"
+  - name: "Organizing Committee"
+    email: rc-home-oc@lists.robocup.org
+    members:
+      - name: "Mauricio Matamoros"
+        role: "Chair"
+        affiliation: "UNAM, Mexico"
+      - name: "Komei Sugiura"
+        role: "Local Chair"
+        affiliation: "NICT, Japan"
+      - name: "Francisco Javier Rodriguez Lera"
+        affiliation: "University of Luxembourg"
+      - name: "Raphael Memmesheimer"
+        affiliation: "University of Koblenz, Germany"

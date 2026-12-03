@@ -1,0 +1,40 @@
+year: 2022
+committees:
+  - name: "Executive Committee"
+    email: rc-home-ec@lists.robocup.org
+    members:
+      - name: "Alexander Moriarty"
+        affiliation: "Boston Dynamics, USA"
+      - name: "Hiroyuki Okada"
+        affiliation: "Tamagawa University, Japan"
+      - name: "Justin Hart"
+        affiliation: "University of Texas at Austin, USA"
+      - name: "Mauricio Matamoros"
+        affiliation: "University of Koblenz, Germany"
+  - name: "Technical Committee"
+    email: rc-home-tc@lists.robocup.org
+    members:
+      - name: "Carlos Quintero"
+        affiliation: "Rice University, Colombia"
+      - name: "Johannes Kummert"
+        affiliation: "Bielefeld University, Germany"
+      - name: "Luis Contreras"
+        affiliation: "Tamagawa University, Japan"
+      - name: "Nathalie Connolly"
+        affiliation: "Hekaton Studio, Canada"
+      - name: "Nick Walker"
+        affiliation: "University of Washington, USA"
+      - name: "Pedro Peña"
+        affiliation: "University of Miami, USA"
+  - name: "Organizing Committee"
+    email: rc-home-oc@lists.robocup.org
+    members:
+      - name: "Maxime St-Pierre"
+        role: "Chair"
+        affiliation: "Clearpath Robotics, Canada"
+      - name: "Fagner Pimentel"
+        affiliation: "FEI University Center, Brazil"
+      - name: "Florian Lier"
+        affiliation: "University of Bielefeld, Germany"
+      - name: "Sven Wachsmuth"
+        affiliation: "University of Bielefeld, Germany"

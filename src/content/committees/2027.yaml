@@ -1,0 +1,36 @@
+year: 2027
+committees:
+  - name: "Executive Committee"
+    email: rc-home-ec@lists.robocup.org
+    members:
+      - name: "Johannes Kummert"
+        affiliation: "Bielefeld University, Germany"
+      - name: "Katarzyna Pasternak"
+        affiliation: "University of Miami, USA"
+      - name: "Matteo Leonetti"
+        affiliation: "King's College London, UK"
+      - name: "Luis Contreras"
+        affiliation: "Tokyo Information Design Professional University, Japan"
+  - name: "Technical Committee"
+    email: rc-home-tc@lists.robocup.org
+    members:
+      - name: "Leroy Ruegemer"
+        role: "Chair"
+        affiliation: "Bielefeld University, Germany"
+      - name: "Adam Golding"
+        affiliation: "UNSW Sydney, Australia"
+      - name: "Tiago Ribeiro"
+        affiliation: "Universidade do Minho, Portugal"
+      - name: "Taewoong Kang"
+        affiliation: "Pusan National University, South Korea"
+      - name: "Keith Valentin"
+        affiliation: "Soka University, Japan"
+      - name: Jonas Bode
+        affiliation: "University of Bonn, Germany"
+  - name: "Organizing Committee"
+    email: rc-home-oc@lists.robocup.org
+    members:
+      - name: "Vanessa Hassouna"
+        role: "Local Chair"
+        affiliation: "Bremen University, Germany"
+

@@ -1,0 +1,41 @@
+year: 2020
+committees:
+  - name: "Executive Committee"
+    email: rc-home-ec@lists.robocup.org
+    members:
+      - name: "Caleb Rascon"
+        affiliation: "UNAM, Mexico"
+      - name: "Kai Chen"
+        affiliation: "USTC, China"
+      - name: "Mauricio Matamoros"
+        affiliation: "University of Koblenz, Germany"
+      - name: "Sven Wachsmuth"
+        affiliation: "Bielefeld University, Germany"
+  - name: "Technical Committee"
+    email: rc-home-tc@lists.robocup.org
+    members:
+      - name: "Alexander Moriarty"
+        affiliation: "Fetch Robotics, USA"
+      - name: "Allison Henry"
+        affiliation: "USA"
+      - name: "Johannes Kummert"
+        affiliation: "Bielefeld University, Germany"
+      - name: "Justin Hart"
+        affiliation: "University of Texas at Austin, USA"
+      - name: "Sammy Pfeiffer"
+        affiliation: "University of Technology Sydney, Australia"
+  - name: "Organizing Committee"
+    email: rc-home-oc@lists.robocup.org
+    members:
+      - name: "Maxime St-Pierre"
+        role: "Chair"
+        affiliation: "Clearpath Robotics, Canada"
+      - name: "Colm Flanagan"
+        role: "Local Chair"
+        affiliation: "Principal Logistics Technologies, Ireland"
+      - name: "Fabrice Jumel"
+        affiliation: "Université de Lyon, France"
+      - name: "Angelica Lim"
+        affiliation: "Canada"
+      - name: "Jesus Savage"
+        affiliation: "University of Mexico, Mexico"

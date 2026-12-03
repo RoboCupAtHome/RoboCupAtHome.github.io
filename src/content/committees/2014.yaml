@@ -1,0 +1,41 @@
+year: 2014
+committees:
+  - name: "Executive Committee"
+    email: rc-home-ec@lists.robocup.org
+    members:
+      - name: "Dirk Holz"
+        affiliation: "University of Bonn, Germany"
+      - name: "Javier Ruiz del Solar"
+        affiliation: "Universidad de Chile, Chile"
+      - name: "Komei Sugiura"
+        affiliation: "NICT, Japan"
+      - name: "Sven Wachsmuth"
+        affiliation: "Bielefeld University, Germany"
+  - name: "Technical Committee"
+    email: rc-home-tc@lists.robocup.org
+    members:
+      - name: "Kai Chen"
+        affiliation: "USTC, China"
+      - name: "Caleb Rascon"
+        affiliation: "UNAM, Mexico"
+      - name: "Amirhosein Shantia"
+        affiliation: "University of Groningen, Netherlands"
+      - name: "Jörg Stückler"
+        affiliation: "University of Bonn, Germany"
+  - name: "Organizing Committee"
+    email: rc-home-oc@lists.robocup.org
+    members:
+      - name: "Maja Rudinac"
+        role: "Chair"
+        affiliation: "Delft University of Technology, Netherlands"
+      - name: "Josemar Rodrigues de Souza"
+        role: "Local Chair"
+        affiliation: "Bahia State University, Brazil"
+      - name: "Rong Xiong"
+        affiliation: "Zhejiang University, China"
+      - name: "Pruittikorn Smithmaitrie"
+        affiliation: "Prince of Songkhla University, Thailand"
+      - name: "Mauricio Matamoros"
+        affiliation: "UNAM, Mexico"
+      - name: "Viktor Seib"
+        affiliation: "University of Koblenz-Landau, Germany"

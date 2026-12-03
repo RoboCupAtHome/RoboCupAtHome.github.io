@@ -170,6 +170,18 @@ function computePodium(runs) {
 
 // ── LOAD ──────────────────────────────────────────────────────────
 
+// Sort key: event end date (or start) as epoch millis, 0 when unknown.
+// Handles string dates (admin form / migration), Firestore Timestamps, and millis.
+function compDate(c) {
+  const d = c.endDate || c.startDate;
+  if (!d) return 0;
+  if (typeof d === 'number') return d;
+  if (typeof d === 'string') return Date.parse(d) || 0;
+  if (typeof d.toMillis === 'function') return d.toMillis();
+  if (typeof d.seconds === 'number') return d.seconds * 1000;
+  return 0;
+}
+
 async function load() {
   await ensureAuth();
 
@@ -186,6 +198,10 @@ async function load() {
     .filter(c => c.name)
     .sort((a, b) => {
       if (a.adminCreated !== b.adminCreated) return a.adminCreated ? -1 : 1;
+      // Newest first; within a year order by actual event date (endDate, else startDate).
+      // Undated docs (legacy imports) fall back to year, then stay after dated ones.
+      const da = compDate(a), db = compDate(b);
+      if (da !== db) return db - da;
       return (b.year || 0) - (a.year || 0);
     });
 

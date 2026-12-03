@@ -20,3 +20,6 @@ scripts/robocup-home-firebase-adminsdk-fbsvc-c8c7122b90.json
 service-account.json
 scripts/service-account.json
 GPSRRobocupRulebook.pdf
+
+.vscode/
+.container-home/

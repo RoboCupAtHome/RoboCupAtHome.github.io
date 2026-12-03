@@ -1,25 +1,36 @@
-.firebaserc
+# --- Build output / caches ---
+.astro/
 dist/
 node_modules/
-.astro/
+
+# --- Firebase local emulator, exports & project config ---
 emulator-data/
+firebase-export-*/
+.firebaserc
 *firebase-debug*.log
 *firestore-debug*.log
 *ui-debug*.log
 *database-debug*.log
-.DS_Store
-CLAUDE.md
-.claude
-RobocupRulebook.pdf
-TestsRobocupRulebook.pdf
-DEPLOYMENT.md
-DEFERRED_IMPROVEMENTS.md
-firebase-export-1782725488432JCE1VU
+
+# --- Service-account credentials — never commit ---
 robocup-home-firebase-adminsdk-fbsvc-c8c7122b90.json
 scripts/robocup-home-firebase-adminsdk-fbsvc-c8c7122b90.json
 service-account.json
 scripts/service-account.json
+
+# --- Local docs & notes (not published) ---
+AGENTS.md
+CLAUDE.md
+.claude
+DEPLOYMENT.md
+DEFERRED_IMPROVEMENTS.md
+
+# --- Rulebook PDFs (reference material, not site content) ---
+RobocupRulebook.pdf
+TestsRobocupRulebook.pdf
 GPSRRobocupRulebook.pdf
 
+# --- Editor / OS / dev container ---
 .vscode/
 .container-home/
+.DS_Store

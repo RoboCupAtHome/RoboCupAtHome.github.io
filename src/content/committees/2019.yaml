@@ -1,0 +1,37 @@
+year: 2019
+committees:
+  - name: "Executive Committee"
+    email: rc-home-ec@lists.robocup.org
+    members:
+      - name: "Kai Chen"
+        affiliation: "USTC, China"
+      - name: "Dirk Holz"
+        affiliation: "University of Bonn, Germany"
+      - name: "Caleb Rascon"
+        affiliation: "UNAM, Mexico"
+      - name: "Sven Wachsmuth"
+        affiliation: "Bielefeld University, Germany"
+  - name: "Technical Committee"
+    email: rc-home-tc@lists.robocup.org
+    members:
+      - name: "Justin Hart"
+        affiliation: "University of Texas at Austin, USA"
+      - name: "Raphael Memmesheimer"
+        affiliation: "University of Koblenz-Landau, Germany"
+      - name: "Sammy Pfeiffer"
+        affiliation: "University of Technology Sydney, Australia"
+  - name: "Organizing Committee"
+    email: rc-home-oc@lists.robocup.org
+    members:
+      - name: "Mauricio Matamoros"
+        role: "Chair"
+        affiliation: "University of Koblenz-Landau, Germany"
+      - name: "Nathalie Connolly"
+        role: "Local Chair"
+        affiliation: "Concordia University, Canada"
+      - name: "Alexander Moriarty"
+        affiliation: "Fetch Robotics, USA"
+      - name: "Fabrice Jumel"
+        affiliation: "Université de Lyon, France"
+      - name: "Jesus Savage"
+        affiliation: "UNAM, Mexico"

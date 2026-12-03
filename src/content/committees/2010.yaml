@@ -1,0 +1,37 @@
+year: 2010
+committees:
+  - name: "Executive Committee"
+    email: rc-home-ec@lists.robocup.org
+    members:
+      - name: "Luca Iocchi"
+        affiliation: "University of Rome La Sapienza, Italy"
+      - name: "Javier Ruiz del Solar"
+        affiliation: "Universidad de Chile, Chile"
+      - name: "Tijn van der Zant"
+        affiliation: "INSERM, Robot Cognition Laboratory, Lyon, France"
+  - name: "Technical Committee"
+    email: rc-home-tc@lists.robocup.org
+    members:
+      - name: "Jean-Daniel Dessimoz"
+        affiliation: "HEIG-VD, Switzerland"
+      - name: "Dirk Holz"
+        affiliation: "University of Bonn, Germany"
+      - name: "David Gossow"
+        affiliation: "University of Koblenz, Germany"
+      - name: "Komei Sugiura"
+        affiliation: "NICT, Japan"
+  - name: "Organizing Committee"
+    email: rc-home-oc@lists.robocup.org
+    members:
+      - name: "Jesus Savage"
+        role: "Chair"
+        affiliation: "UNAM, Mexico"
+      - name: "John Heng"
+        role: "Local Chair"
+        affiliation: "Nanyang Technological University, Singapore"
+      - name: "Rajesh Mohan"
+        affiliation: "Singapore"
+      - name: "Sven Wachsmuth"
+        affiliation: "Bielefeld University, Germany"
+      - name: "Fariborz Mahmoudi"
+        affiliation: "Qazvin Azad University, Iran"

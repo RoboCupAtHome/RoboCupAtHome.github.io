@@ -1,0 +1,39 @@
+year: 2012
+committees:
+  - name: "Executive Committee"
+    email: rc-home-ec@lists.robocup.org
+    members:
+      - name: "Luca Iocchi"
+        affiliation: "University of Rome La Sapienza, Italy"
+      - name: "Javier Ruiz del Solar"
+        affiliation: "Universidad de Chile, Chile"
+      - name: "Komei Sugiura"
+        affiliation: "NICT, Japan"
+      - name: "Tijn van der Zant"
+        affiliation: "University of Groningen, Netherlands"
+  - name: "Technical Committee"
+    email: rc-home-tc@lists.robocup.org
+    members:
+      - name: "Dirk Holz"
+        affiliation: "University of Bonn, Germany"
+      - name: "Fariborz Mahmoudi"
+        affiliation: "Qazvin Azad University, Iran"
+      - name: "Caleb Rascon"
+        affiliation: "UNAM, Mexico"
+      - name: "Sven Wachsmuth"
+        affiliation: "Bielefeld University, Germany"
+  - name: "Organizing Committee"
+    email: rc-home-oc@lists.robocup.org
+    members:
+      - name: "Mohan Rajesh"
+        role: "Chair"
+        affiliation: "Singapore Polytechnic, Singapore"
+      - name: "Enrique Sucar"
+        role: "Local Chair"
+        affiliation: "Mexico"
+      - name: "Susanne Thierfelder"
+        affiliation: "Germany"
+      - name: "James Xie"
+        affiliation: "China"
+      - name: "Mauricio Matamoros"
+        affiliation: "UNAM, Mexico"
